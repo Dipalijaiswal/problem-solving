@@ -78,6 +78,11 @@ Interested in software development, problem-solving, Data Structures and Algorit
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
 - 💻 [GitHub](https://github.com/Dipalijaiswal)
+- ## 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
+- 🐙 [GitHub](https://github.com/Dipalijaiswal)
+- 💻 [LeetCode](https://leetcode.com/u/dipalijaiswal098/)
 
 ---
 
