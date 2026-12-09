@@ -74,15 +74,13 @@ MCA Candidate | Aspiring Full Stack Developer
 
 Interested in software development, problem-solving, Data Structures and Algorithms, and learning new technologies.
 
-### Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
-- 💻 [GitHub](https://github.com/Dipalijaiswal)
 - ## 🤝 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
 - 🐙 [GitHub](https://github.com/Dipalijaiswal)
 - 💻 [LeetCode](https://leetcode.com/u/dipalijaiswal098/)
+- 🟢 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/dipalijaij870?tab=activity)
+
 
 ---
 
